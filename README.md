@@ -43,5 +43,5 @@ Run each command from the repository root:
 ![P3 remove](set1/p3/screenshots/p3-remove.png)
 
 ### P4 - Safe Menu Program
-![P4 errors](set1/p4/screenshots/p4-errors-1.png)
-![P4 errors continued](set1/p4/screenshots/p4-errors-2.png)
+![P4 errors](set1/p4/screenshots/p4-output1.png)
+![P4 errors continued](set1/p4/screenshots/p4-output2.png)
