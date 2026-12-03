@@ -1,8 +1,8 @@
 # ELEC4-Python-Perez
 
-**Name:** Nick Irish Perez
-**Section:** IV-BSIT A
-**Course:** ELEC 4 - Python Programming
+**Name:** Nick Irish Perez<br>
+**Section:** IV-BSIT A<br>
+**Course:** ELEC 4 - Python Programming<br>
 **Instructor:** Carl Gustaf Patrik B. Ferrer
 
 ## Activities
@@ -11,10 +11,10 @@
 
 | Activity | Description | Folder |
 |---|---|---|
-| P1 | (one line about the grade calculator) | [set1/p1](set1/p1) |
-| P2 | (one line about student_utils and p2_main) | [set1/p2](set1/p2) |
-| P3 | (one line about the record manager) | [set1/p3](set1/p3) |
-| P4 | (one line about the safe menu program) | [set1/p4](set1/p4) |
+| P1 | Menu-driven student grade calculator that shows the average, highest, lowest, and pass/fail status. | [set1/p1](set1/p1) |
+| P2 | A custom `student_utils` module with the grade functions, used by `p2_main.py`, which prints a report with the date and time. | [set1/p2](set1/p2) |
+| P3 | Menu-driven record manager to add, remove, search, and display student names, with duplicate prevention. | [set1/p3](set1/p3) |
+| P4 | Menu-driven program that handles bad input, division by zero, and missing files without crashing. | [set1/p4](set1/p4) |
 
 ## How to run
 
