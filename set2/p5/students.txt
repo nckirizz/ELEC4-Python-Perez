@@ -1,3 +1,5 @@
 23-LN-1234|Steve Caampued|IV-BSIT-A|90.00
 23-LN-5685|Nick Perez|IV-BSIT-C|78.00
 23-LN-1235|Chitae Fukiko|IV-BSIT-C|100.00
+23-LN-9001|Jesse Maralit|IV-BSIT-B|95.00
+22-LNT-5125|Jake Bernal|IV-BSIT-A|99.00
