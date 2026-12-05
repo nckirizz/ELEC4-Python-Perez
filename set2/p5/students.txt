@@ -1,0 +1,3 @@
+23-LN-1234|Steve Caampued|IV-BSIT-A|90.00
+23-LN-5685|Nick Perez|IV-BSIT-C|78.00
+23-LN-1235|Chitae Fukiko|IV-BSIT-C|100.00
